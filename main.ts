@@ -9,8 +9,6 @@
 const fs = require('fs');
 const path = require('path');
 
-// The entry text: a 30-word explanation of a '404 - Page not found' error to a
-// smart non-technical father, with one useful next step.
 const ENTRY_TEXT =
   'The page is gone: the link was wrong, the page moved, or it was removed. Check the address for a typo, or use the site menu or search bar.';
 
